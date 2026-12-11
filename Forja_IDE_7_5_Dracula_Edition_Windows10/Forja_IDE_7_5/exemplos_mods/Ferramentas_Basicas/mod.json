@@ -1,0 +1,14 @@
+{
+  "id": "forja.exemplo.ferramentas_basicas",
+  "name": "Ferramentas Básicas",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_forja_version": "4.1",
+  "type": "plugin",
+  "author": "Equipe Forja",
+  "description": "Adiciona comandos para inserir um cabeçalho C e contar linhas do editor.",
+  "permissions": [
+    "editor.read",
+    "editor.write"
+  ]
+}

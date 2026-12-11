@@ -1,0 +1,17 @@
+{
+  "C": ["clangd"],
+  "C++": ["clangd"],
+  "C#": ["csharp-ls"],
+  "Java": ["jdtls"],
+  "JavaScript": ["typescript-language-server", "--stdio"],
+  "TypeScript": ["typescript-language-server", "--stdio"],
+  "Python": ["basedpyright-langserver", "--stdio"],
+  "Go": ["gopls", "serve"],
+  "Rust": ["rust-analyzer"],
+  "Ruby": ["ruby-lsp"],
+  "Kotlin": ["kotlin-language-server"],
+  "Lua": ["lua-language-server", "--stdio"],
+  "Luau": ["luau-lsp", "lsp"],
+  "PHP": ["intelephense", "--stdio"],
+  "SQL": ["sql-language-server", "up"]
+}

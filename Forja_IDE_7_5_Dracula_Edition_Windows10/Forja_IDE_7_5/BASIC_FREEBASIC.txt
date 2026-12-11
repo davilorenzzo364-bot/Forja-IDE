@@ -1,0 +1,18 @@
+SUPORTE A BASIC — FORJA IDE 5.2
+
+A implementação escolhida é FreeBASIC, uma linguagem BASIC compilada e gratuita, adequada para experimentar BASIC clássico mantendo ferramentas modernas.
+
+Como usar:
+1. Instale o compilador FreeBASIC no Windows pelo site oficial: https://www.freebasic.net/
+2. Adicione a pasta que contém fbc.exe ao PATH do Windows.
+3. Feche e abra novamente a Forja IDE.
+4. Selecione FreeBASIC na lista Linguagem.
+5. Crie um arquivo .bas e pressione F5.
+
+Exemplo:
+PRINT "Ola, mundo!"
+INPUT "Qual e o seu nome? "; nome$
+PRINT "Bem-vindo, "; nome$
+SLEEP
+
+Observação: o FreeBASIC não é incluído no ZIP. É necessário instalar o compilador separadamente. A integração foi verificada sintaticamente, mas não foi testada com o compilador FreeBASIC instalado neste ambiente.

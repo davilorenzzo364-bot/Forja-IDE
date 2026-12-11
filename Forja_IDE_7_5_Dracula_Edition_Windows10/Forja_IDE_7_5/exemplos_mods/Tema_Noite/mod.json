@@ -1,0 +1,11 @@
+{
+  "id": "forja.exemplo.tema_noite",
+  "name": "Tema Noite",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_forja_version": "4.1",
+  "type": "theme",
+  "author": "Equipe Forja",
+  "description": "Tema escuro carregado por configuração, sem executar código Python.",
+  "permissions": []
+}

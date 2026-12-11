@@ -1,0 +1,34 @@
+FORJA IDE 7.0 - SQL E BANCOS DE DADOS SQLITE
+============================================
+
+A Forja usa SQLite por meio do módulo sqlite3 da biblioteca padrão do Python.
+Não é necessário instalar um servidor de banco de dados nem um pacote Python extra.
+
+COMO COMEÇAR
+1. Abra o menu "Banco de dados".
+2. Escolha "Criar banco SQLite..." e salve, por exemplo, como dados.db.
+   Ou escolha "Abrir banco SQLite..." para usar um arquivo .db/.sqlite existente.
+3. Selecione SQL no seletor de linguagem e abra/crie um arquivo .sql.
+4. Escreva comandos SQL e pressione F5.
+5. Use "Ver tabelas do banco ativo" para conferir as tabelas e a quantidade de registros.
+
+O banco é persistente: CREATE TABLE, INSERT, UPDATE e DELETE são gravados no arquivo
+.db selecionado. O banco ativo também é lembrado na sessão seguinte.
+
+EXEMPLO
+CREATE TABLE IF NOT EXISTS alunos (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nome TEXT NOT NULL,
+    nota REAL
+);
+
+INSERT INTO alunos (nome, nota) VALUES ('Ana', 9.5);
+SELECT id, nome, nota FROM alunos;
+
+IMPORTANTE
+- O mecanismo integrado desta versão é SQLite. Arquivos .db/.sqlite são bancos locais.
+- MySQL, PostgreSQL, SQL Server e Oracle não são servidores integrados nesta versão.
+- A sintaxe e alguns tipos/funções variam entre bancos. Use a documentação do SQLite
+  para os recursos compatíveis: https://www.sqlite.org/docs.html
+- Faça cópias de segurança dos arquivos de banco antes de operações destrutivas como DROP,
+  DELETE ou UPDATE sem WHERE.

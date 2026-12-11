@@ -1,0 +1,199 @@
+FORJA IDE 6.8 — Windows 10
+
+Linguagens no seletor: C, C++, C#, Java, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Ruby, Lua, Luau, FreeBASIC, PHP, SQL e Arduino.
+
+Para iniciar: execute Iniciar_Forja.bat.
+
+CORREÇÃO DO TERMINAL (6.1)
+A leitura da saída agora é feita em pequenos trechos, para que prompts sem quebra de linha (por exemplo, "Digite um número: ") apareçam antes de você enviar a entrada. Isso evita que o número digitado apareça antes do prompt no terminal integrado.
+
+ATALHOS
+- F5: executar código (ou executar SQL em SQLite na memória).
+- F6: depurar Python.
+- F7: compilar e transferir um sketch Arduino para a placa.
+
+ARDUINO (F7)
+1. Instale o Arduino CLI: https://arduino.github.io/arduino-cli/latest/installation/
+2. Adicione arduino-cli.exe ao PATH e reinicie a Forja.
+3. Instale o core da placa usando o Arduino CLI (exemplo Uno clássico: arduino-cli core install arduino:avr).
+4. Abra/salve um arquivo .ino. Pressione F7.
+5. Informe o FQBN da placa (ex.: arduino:avr:uno) e a porta serial (ex.: COM3).
+6. A Forja compila primeiro e só tenta transferir se a compilação funcionar.
+
+Cuidado: confira o modelo exato da placa e a porta antes de transferir. A placa precisa estar conectada por USB; drivers e core adequados devem estar instalados. A interface pede FQBN e porta a cada transferência.
+
+RUBY
+- Requer Ruby para Windows no PATH: https://rubyinstaller.org/
+- Arquivos .rb; F5 executa com ruby.
+
+TYPESCRIPT
+- Requer Node.js. Recomendado: npm install -g tsx typescript
+- Arquivos .ts; F5 usa tsx se instalado, senão tenta tsc.
+
+KOTLIN
+- Requer JDK e compilador Kotlin (kotlinc) no PATH: https://kotlinlang.org/
+- Arquivos .kt; F5 compila para JAR e executa.
+
+LUAU
+- Requer a CLI Luau instalada e luau.exe no PATH: https://luau.org/
+- Arquivos .luau; F5 executa via CLI. APIs específicas do Roblox não são fornecidas pela CLI standalone.
+
+SQL
+- Arquivos .sql; F5 executa instruções SQLite em banco temporário em memória. Os dados não são salvos entre execuções e não conecta automaticamente a bancos externos.
+
+PHP
+- Selecione PHP e salve como .php ou .phtml. Requer PHP para Windows no PATH: https://www.php.net/downloads.php
+
+FREEBASIC
+- Arquivos .bas/.bi; requer fbc no PATH: https://www.freebasic.net/
+
+As ferramentas de compilação/execução das linguagens precisam ser instaladas separadamente. Mods Python podem executar código arbitrário; instale apenas mods em que confia.
+
+Verificação: sintaxe Python e integridade do pacote verificadas. A interface gráfica, os compiladores externos e uma placa física Arduino não foram testados neste ambiente.
+
+
+NOVO NA VERSAO 6.2: a IDE salva config.json na pasta do programa, lembrando o ultimo arquivo aberto e a ultima linguagem selecionada. Ao iniciar, tenta reabrir automaticamente o arquivo anterior.
+
+TELA DE BOAS-VINDAS (6.3)
+Ao iniciar sem um arquivo restaurado, a aba Início apresenta os botões Criar Novo Arquivo, Abrir Arquivo e Abrir Pasta. Criar ou abrir um arquivo retorna à aba Editor.
+
+
+Forja IDE 6.4: terminal retrátil integrado. Use Ctrl + apóstrofo (Ctrl + ' ) para mostrar/ocultar o terminal. O terminal permanece abaixo das abas do editor e mantém a saída ao ser ocultado.
+
+
+Forja IDE 6.5: autocompletar aprimorado para C, Go e Python. As sugestões aparecem enquanto você digita (a partir de 2 caracteres). Use as setas para navegar, Enter ou Tab para aceitar e Esc para fechar. Ctrl + Espaço também abre as sugestões. O Python utiliza as palavras-chave disponíveis no interpretador instalado, além de nomes internos e funções comuns; C e Go incluem palavras-chave, tipos, funções padrão e APIs frequentes.
+
+
+FORJA IDE 6.6 - AUTOCOMPLETAR
+O autocompletar também oferece sugestões específicas para C++, C#, Ruby e Java, além de C, Go e Python. Digite pelo menos dois caracteres ou use Ctrl+Espaço. Use as setas para navegar e Enter/Tab para aceitar.
+
+
+AUTOCOMPLETAR (6.7)
+- O autocompletar por linguagem oferece palavras-chave, tipos, funções internas e APIs comuns para C, C++, C#, Java, JavaScript, TypeScript, Python, Go, Rust, Kotlin, Ruby, Lua, Luau, FreeBASIC, PHP e SQL.
+- Arduino permanece sem catálogo próprio de sugestões nesta versão.
+- Digite pelo menos dois caracteres para ver sugestões ou use Ctrl+Espaço para abrir a lista.
+- Use as setas para navegar, Enter/Tab para aceitar e Esc para fechar.
+- As sugestões são um catálogo estático de palavras e APIs comuns; não substituem análise semântica, IntelliSense ou documentação da versão instalada.
+
+INTELLISENSE COM LSP (VERSÃO 6.8)
+A Forja agora pode conversar com servidores LSP para obter sugestões contextuais,
+diagnósticos, documentação e navegação até definições. Consulte INTELLISENSE_LSP.txt.
+Atalhos: Ctrl+Espaço (completar), Ctrl+I (documentação/hover), F12 (ir para definição).
+Os servidores são instalados separadamente; a Forja não os baixa automaticamente.
+FreeBASIC mantém o autocompletar local enquanto não houver servidor LSP configurado.
+Arduino permanece fora deste recurso, conforme solicitado.
+
+
+FORJA IDE 6.9 — CORREÇÕES
+- O menu de sugestões pode ser controlado pelo teclado: setas para cima/baixo, Enter ou Tab para aceitar e Esc para fechar.
+- A lista de sugestões também possui os mesmos atalhos quando recebe foco.
+- Executar, compilar, depurar e Arduino mostram o terminal inferior sem selecionar a aba Mods; a aba atual do Notebook é preservada.
+
+
+FORJA IDE 6.10 — EXPLORADOR DE PROJETOS
+
+- Adicionado o botão “＋ Nova pasta” no Explorador lateral e na Oficina de Mods.
+- A pasta é criada dentro da pasta de projeto aberta. Se houver uma pasta selecionada no Explorador, ela será usada como destino; se houver um arquivo selecionado, a pasta será criada ao lado dele.
+- Ao usar “Abrir pasta”, o Forja agora permanece/retorna à aba Editor, em vez de abrir “Criar Mods”.
+
+
+FORJA IDE 6.11 — DRACULA EDITION
+- Interface completa no tema Dracula Classic: fundo #282A36, texto #F8F8F2, seleção #44475A e acentos rosa, roxo, ciano e verde.
+- A tela Início exibe imagens decorativas do Wikimedia Commons quando há conexão com a internet. O aplicativo guarda uma cópia em assets/ após o primeiro carregamento.
+- Imagem “Blacksmith Hammer.jpg”: Achiri Bitamsimli, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Blacksmith_Hammer.jpg
+- Imagem “Blacksmith tools.JPG”: Lacen, domínio público. https://commons.wikimedia.org/wiki/File:Blacksmith_tools.JPG
+- Para exibir as imagens, instale Pillow com: python -m pip install pillow. Sem Pillow ou sem internet, a Forja continua funcionando e mostra um aviso no espaço das imagens.
+
+
+FORJA IDE 6.11 — DRACULA EDITION
+- Interface completa no tema Dracula Classic: fundo #282A36, texto #F8F8F2, seleção #44475A e acentos rosa, roxo, ciano, verde, laranja e amarelo.
+- O tema é aplicado ao editor, explorador, abas, botões, campos, árvores, menus, terminal e tela inicial.
+- A paleta segue as cores oficiais publicadas pelo projeto Dracula Theme: https://github.com/dracula/dracula-theme
+
+FORJA IDE 6.12 - TERMINAL E REDIMENSIONAMENTO
+- A saída dos programas agora é lida em blocos e atualizada em lotes, evitando milhares de atualizações individuais da interface.
+- O histórico visual do terminal é limitado para reduzir o consumo de memória em programas muito verbosos.
+- O ambiente de execução ativa saída sem buffer para processos Python.
+- O terminal fica em um painel vertical redimensionável: arraste a divisória entre o editor e o terminal para aumentar ou diminuir sua altura.
+- Observação: programas C/C++ que exibem um prompt antes de scanf/fgets devem usar fflush(stdout) após o prompt para garantir que ele apareça antes da entrada, pois a saída redirecionada para um pipe pode ficar armazenada em buffer.
+
+
+FORJA IDE 6.13 - CORREÇÃO DE SAÍDA EM C
+---------------------------------------
+Na execução de programas C com GCC/Clang, a Forja inclui automaticamente um pequeno
+header temporário que desativa o buffer de stdout/stderr antes de main(). Isso faz
+com que prompts e mensagens de printf()/puts() apareçam imediatamente no terminal
+integrado, mesmo quando o programa está aguardando scanf() ou outra entrada.
+O código-fonte do usuário não é alterado.
+
+Observação: o recurso depende do suporte ao atributo constructor do GCC/Clang,
+que são os compiladores selecionados pela Forja para arquivos .c.
+
+
+FORJA IDE 6.14 - EXPLORADOR E RESTAURAÇÃO DE PROJETO
+
+- O Explorador lateral agora possui o botão "＋ Novo arquivo".
+- O arquivo é criado dentro da pasta selecionada; se nenhum item estiver selecionado, é criado na raiz do projeto.
+- A sessão registra também a pasta de projeto aberta (pasta_projeto), além do último arquivo e da linguagem.
+- Ao iniciar novamente, a Forja reabre a pasta do projeto e reconstrói a árvore do Explorador.
+- Ao fechar, a Forja grava o conteúdo do arquivo atualmente aberto e salva os dados da sessão.
+
+Observação: os arquivos e subpastas do projeto permanecem nos seus locais originais no disco. A Forja memoriza a pasta e restaura sua árvore; ela não cria uma cópia/backup automático da pasta.
+
+
+FORJA IDE 7.0 - SQLITE E LINGUAGEM NIM
+--------------------------------------
+
+SQL / BANCOS DE DADOS
+- Integração com SQLite por meio do módulo sqlite3 da biblioteca padrão do Python.
+- Menu "Banco de dados": criar banco .db, abrir banco existente, listar tabelas e fechar banco.
+- Os scripts .sql são executados no banco ativo; as alterações são persistidas no arquivo.
+- O caminho do banco ativo é lembrado na sessão.
+- Esta versão integra SQLite local. MySQL, PostgreSQL, SQL Server e Oracle não são
+  conectores incluídos nesta versão.
+- Consulte SQLITE_E_BANCOS_DE_DADOS.txt e exemplos_sql/.
+
+NIM
+- Adicionada a linguagem Nim (.nim) ao seletor, abertura e criação de arquivos.
+- F5 executa usando `nim r` (o compilador Nim precisa estar instalado e no PATH).
+- Autocompletar local com palavras-chave, tipos, funções e módulos comuns de Nim.
+- Realce básico de sintaxe e modelo de código inicial.
+- O compilador Nim também precisa de um compilador C, como GCC/MinGW-w64.
+- Consulte NIM.txt e exemplos_nim/ para instalação e exemplo.
+
+A versão 7.0 mantém o tema Dracula e os recursos anteriores da Forja 6.14.
+
+FORJA IDE 7.1 - AJUSTES DE AUTOCOMPLETAR E TEMA
+------------------------------------------------
+- Enter aceita a sugestão selecionada no autocompletar; sem popup, mantém a
+  inserção normal de nova linha com indentação.
+- Escape fecha o autocompletar sem alterar o código.
+- Setas para cima/baixo navegam pelas sugestões; Tab também aceita a sugestão.
+- A lista de sugestões e sua barra de rolagem usam cores Dracula.
+- A lista suspensa de linguagens recebe cores escuras compatíveis com o tema.
+
+
+FORJA IDE 7.2 - CORRECAO DA NAVEGACAO DO AUTOCOMPLETAR
+-------------------------------------------------------
+- As setas para cima/baixo agora têm atalhos explícitos no editor.
+- Quando a lista de sugestões está aberta, as setas mudam somente a seleção
+  da sugestão, sem mover o cursor do editor nem reiniciar a seleção.
+- Fora do autocompletar, as setas continuam funcionando normalmente no editor.
+
+
+FORJA IDE 7.3 - CORREÇÃO DO AUTOCOMPLETE
+- Corrigido o evento KeyRelease: as setas não recriam mais a lista de sugestões.
+- Caracteres vazios não disparam novas buscas de autocomplete.
+- Cima/baixo mantêm a seleção enquanto a lista está aberta.
+
+
+FORJA IDE 7.4 - CORREÇÃO DO AUTOCOMPLETAR
+- Sugestões locais aparecem ao digitar, sem depender do LSP.
+- Resultado vazio do LSP não apaga sugestões locais.
+- Setas, Enter, Tab e Escape não atualizam indevidamente a lista.
+
+FORJA IDE 7.5 - AUTOCOMPLETAR LOCAL AMPLIADO
+- Catálogos locais ampliados para C, C++, C# e Rust.
+- Inclui palavras-chave, palavras contextuais, tipos, macros, funções e APIs comuns.
+- As sugestões dessas quatro linguagens não dependem de servidor LSP externo.
+- O LSP continua opcional para recursos semânticos avançados, quando instalado.

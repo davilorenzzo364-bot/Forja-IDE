@@ -1,0 +1,3 @@
+FORJA IDE 5.1 - GERAR EXECUTAVEL
+
+No Windows, extraia todo o ZIP e execute GERAR_EXE_NO_WINDOWS.bat. O script instala PyInstaller e cria dist\ForjaIDE\ForjaIDE.exe. Necessita internet na primeira compilacao. Distribua a pasta dist\ForjaIDE completa, nao apenas o exe.

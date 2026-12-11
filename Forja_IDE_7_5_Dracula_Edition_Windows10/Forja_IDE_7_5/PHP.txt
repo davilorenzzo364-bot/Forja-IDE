@@ -1,0 +1,18 @@
+SUPORTE A PHP — FORJA IDE 5.3
+
+A Forja agora reconhece PHP (.php e .phtml), oferece realce de sintaxe e sugestões básicas, e pode executar scripts PHP pelo F5.
+
+Como usar no Windows 10:
+1. Instale o PHP para Windows: https://www.php.net/downloads.php
+2. Adicione ao PATH a pasta que contém php.exe.
+3. Feche e abra novamente a Forja.
+4. Selecione PHP, crie um arquivo index.php e pressione F5.
+
+Exemplo:
+<?php
+echo "Olá, mundo!";
+$nome = "Davi";
+echo "\nBem-vindo, " . $nome;
+?>
+
+Nota: PHP é executado pelo interpretador PHP CLI local. A Forja não inclui php.exe nem um servidor web. Para testar páginas web, configure separadamente um servidor local.

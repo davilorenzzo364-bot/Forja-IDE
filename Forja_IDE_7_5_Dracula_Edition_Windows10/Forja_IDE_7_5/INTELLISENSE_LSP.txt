@@ -1,0 +1,49 @@
+FORJA IDE 6.8 — INTELLISENSE COM LANGUAGE SERVER PROTOCOL (LSP)
+
+O que esta versão oferece
+- Autocompletar contextual retornado pelo servidor de linguagem (Ctrl+Espaço).
+- Diagnósticos do servidor: erros e avisos no status.
+- Hover/documentação do símbolo sob o cursor (Ctrl+I).
+- Ir para definição (F12).
+- Sincronização do documento enquanto você digita.
+- Mantém as sugestões locais como alternativa quando não há servidor instalado.
+
+IMPORTANTE
+O Forja implementa o cliente LSP, mas os servidores são ferramentas independentes.
+Para ter IntelliSense semântico, instale o servidor da linguagem e suas dependências.
+O programa não baixa executáveis automaticamente. Reinicie o Forja após instalar.
+
+SERVIDORES RECOMENDADOS (Windows)
+- C/C++: clangd (instale LLVM/clangd; inclua clangd.exe no PATH).
+- C#: csharp-ls (instale o SDK .NET e depois: dotnet tool install --global csharp-ls).
+- Java: Eclipse JDT Language Server (jdtls; requer JDK compatível e configuração do executável no PATH).
+- JavaScript/TypeScript: Node.js e npm; execute: npm install -g typescript typescript-language-server.
+- Python: Python e pip; execute: python -m pip install --user basedpyright.
+- Go: instale Go e execute: go install golang.org/x/tools/gopls@latest.
+- Rust: instale Rust via rustup e execute: rustup component add rust-analyzer.
+- Ruby: instale Ruby e execute: gem install ruby-lsp.
+- Kotlin: instale o Kotlin Language Server e coloque kotlin-language-server no PATH.
+- Lua: instale LuaLS (lua-language-server) e coloque o executável no PATH.
+- Luau: instale luau-lsp e coloque o executável no PATH.
+- PHP: instale Node.js e execute: npm install -g intelephense.
+- SQL: instale Node.js e execute: npm install -g sql-language-server.
+
+FREEBASIC
+Não há um servidor LSP amplamente padronizado e mantido que o Forja possa presumir.
+FreeBASIC continua com sugestões locais; não é anunciado como IntelliSense semântico.
+
+ARDUINO
+Fica fora deste sistema, conforme a decisão anterior do projeto.
+
+PERSONALIZAR COMANDOS
+Edite lsp_servers.json. Cada chave é o nome mostrado no seletor de linguagem e o valor
+é uma lista: primeiro o executável, depois seus argumentos. Exemplo:
+  "Python": ["pyright-langserver", "--stdio"]
+Use caminhos absolutos se o servidor não estiver no PATH, por exemplo:
+  "C++": ["C:/LLVM/bin/clangd.exe"]
+
+OBSERVAÇÕES
+- Para melhores resultados, abra a pasta do projeto em vez de apenas um arquivo.
+- Alguns servidores precisam de arquivos de projeto/solução ou dependências instaladas.
+- A disponibilidade de recursos depende do servidor, da versão e da configuração local.
+- O Forja continua leve: nenhum servidor é iniciado se o executável não for encontrado.

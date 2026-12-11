@@ -1,0 +1,9 @@
+{
+  "background": "#171923",
+  "foreground": "#e6e8ef",
+  "cursor": "#ffffff",
+  "gutter_background": "#222636",
+  "gutter_foreground": "#aab1c5",
+  "console_background": "#11131a",
+  "console_foreground": "#e6e8ef"
+}

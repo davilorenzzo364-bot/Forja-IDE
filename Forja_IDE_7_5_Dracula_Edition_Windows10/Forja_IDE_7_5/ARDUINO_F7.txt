@@ -1,0 +1,18 @@
+ARDUINO NA FORJA IDE 6.0
+
+O atalho F7 compila e transfere o arquivo .ino atual usando Arduino CLI.
+
+Requisitos:
+- Arduino CLI instalado e no PATH.
+- Core da placa instalado.
+- Placa conectada por USB, driver correto e porta serial conhecida.
+- Arquivo aberto/salvo com extensão .ino.
+
+Ao pressionar F7, informe o FQBN (ex.: arduino:avr:uno) e a porta (ex.: COM3). A Forja compila primeiro; se houver erro, não tenta transferir. Se a compilação for bem-sucedida, tenta enviar o programa à placa.
+
+Instalação do Arduino CLI: https://arduino.github.io/arduino-cli/latest/installation/
+Exemplo para instalar o core AVR: arduino-cli core install arduino:avr
+Para ver placas conectadas: arduino-cli board list
+Para listar FQBNs conhecidos: arduino-cli board listall
+
+A Forja não detecta automaticamente placa/porta nesta versão. Confirme os dados antes de transferir.

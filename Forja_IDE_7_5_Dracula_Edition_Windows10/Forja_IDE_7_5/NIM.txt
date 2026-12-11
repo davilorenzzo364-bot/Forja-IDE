@@ -1,0 +1,29 @@
+FORJA IDE 7.0 - LINGUAGEM NIM
+============================
+
+A Forja reconhece arquivos .nim, oferece sugestões locais de palavras-chave, tipos e
+funções comuns, realce básico de sintaxe e execução pelo compilador Nim.
+
+INSTALAÇÃO NO WINDOWS
+1. Acesse a página oficial: https://nim-lang.org/install_windows.html
+2. Baixe a versão adequada ao Windows (normalmente x86_64 para sistemas 64-bit).
+3. Extraia e execute finish.exe conforme as instruções oficiais.
+4. Garanta que nim.exe esteja no PATH do Windows.
+5. O Nim também precisa de um compilador C, como GCC/MinGW-w64, para gerar programas.
+6. Feche e abra novamente a Forja para atualizar o PATH.
+
+EXECUÇÃO
+Abra um arquivo .nim e pressione F5. A Forja usa `nim r` para compilar e executar.
+
+AUTOCOMPLETAR
+As sugestões locais aparecem ao digitar pelo menos dois caracteres. Use as setas para
+escolher e Enter ou Tab para aceitar. Ctrl+Espaço continua disponível para servidores LSP
+quando configurados. Nesta versão, Nim usa o catálogo local de palavras e APIs comuns;
+não é um IntelliSense semântico completo.
+
+EXEMPLO
+proc main() =
+    let nome = "Forja"
+    echo "Olá, ", nome, "!"
+
+main()
