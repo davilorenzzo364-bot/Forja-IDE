@@ -1,83 +1,85 @@
-🔨 Forja IDE pyhton version
-language/linguagem: english and pt br
-A lightweight, customizable IDE with support for multiple programming languages.
+# 🔨 Forja IDE 7.5 – Dracula Edition
 
-📌 About the Project
+**Uma IDE leve, simples e personalizável para Windows.**
 
-Forja IDE is an Integrated Development Environment (IDE) designed to provide a simple, lightweight, and functional development environment for programmers.
+A Forja IDE é um ambiente de desenvolvimento criado em Python com Tkinter, desenvolvido com o objetivo de oferecer uma experiência de programação simples, leve e acessível, reunindo ferramentas úteis em uma única interface.
 
-Inspired by IDEs such as Visual Studio Code, Forja brings together a code editor, integrated terminal, file explorer, syntax highlighting, a mod system, and development tools for multiple programming languages.
+O projeto busca oferecer funcionalidades inspiradas em editores como o Visual Studio Code, mantendo uma estrutura mais simples e com menor consumo de recursos.
 
-The project is built with Python and the Tkinter GUI toolkit, prioritizing simplicity, organization, and low resource consumption.
+## ✨ Funcionalidades
 
-🛠️ Technologies Used
+- **Editor de código:** edição de arquivos com destaque de sintaxe.
+- **Autocompletar:** sugestões locais de palavras-chave, tipos, funções e bibliotecas.
+- **Suporte a várias linguagens:** C, C++, C#, C, Go, Python, Java, JavaScript, TypeScript, Rust, Ruby, Kotlin, Lua, Luau, PHP, SQL, FreeBASIC, Nim e outras.
+- **Terminal integrado:** execute comandos e acompanhe a saída dos programas sem sair da IDE.
+- **Explorador de arquivos:** abra pastas e organize os arquivos dos seus projetos.
+- **Sistema de Mods:** possibilidade de personalizar e ampliar a IDE.
+- **Tema Dracula:** interface escura com cores inspiradas no tema Dracula.
+- **Salvamento automático:** preserva o conteúdo dos arquivos durante a edição.
+- **Restauração de sessão:** lembra o último arquivo, a linguagem e a pasta do projeto.
+- **Depurador Python:** ferramenta básica de depuração utilizando `pdb`.
+- **Integração com SQLite:** criação, abertura e execução de comandos em bancos de dados SQLite.
+- **Suporte a Nim:** execução de arquivos Nim pela IDE.
+
+## 🧠 Autocompletar
+
+A Forja possui catálogos locais de sugestões para diversas linguagens.
+
+Na versão 7.5, os catálogos de C, C++, C# e Rust foram ampliados, incluindo palavras-chave, tipos, funções, macros e elementos comuns das bibliotecas padrão.
+
+O autocompletar básico não depende de servidores LSP externos nessas linguagens.
+
+A integração com LSP continua disponível para recursos mais avançados, dependendo da configuração e dos servidores instalados.
+
+## 🛠️ Tecnologias utilizadas
 
 - Python 3
-- Tkinter (graphical user interface)
-- JSON (configuration storage)
-- PyInstaller (optional, for packaging the application as an executable)
-- External tools for compiling and running programs in supported languages
+- Tkinter
+- SQLite
+- LSP (Language Server Protocol)
+- Compiladores e interpretadores externos
 
-💻 Requirements
+## 💻 Requisitos
 
-To run Forja IDE directly from its source code, you need:
+- Windows 10 ou superior.
+- Python 3 instalado.
+- Tkinter disponível na instalação do Python.
+- Compiladores ou interpretadores necessários para as linguagens que você deseja utilizar.
 
-1. Windows 10 or a compatible Windows version.
-2. Python 3 installed.
-3. Tkinter available in your Python installation.
-4. The project files extracted into a folder.
+**Importante:** a Forja não inclui todos os compiladores e interpretadores. Eles devem ser instalados separadamente.
 
-Important: Forja IDE is not currently distributed as a standalone ".exe" application. It runs through Python using the "Iniciar_Forja.bat" launcher.
+## 🚀 Como executar
 
-🔧 Compilers and Interpreters
+1. Baixe ou clone este repositório.
+2. Extraia os arquivos, caso tenha baixado o ZIP.
+3. Instale o Python 3, caso ainda não esteja instalado.
+4. Execute o arquivo `Iniciar_Forja.bat`.
+5. A IDE será iniciada.
 
-Compilers and interpreters must be installed separately. Forja does not include all language toolchains in its package.
+## 📦 Gerar executável
 
-Depending on the language you want to use, you may need tools such as:
+A Forja é desenvolvida em Python e não é distribuída originalmente como um executável independente.
 
-- GCC / MinGW — C and C++
-- JDK — Java
-- .NET SDK — C#
-- Node.js and TypeScript — JavaScript and TypeScript
-- Python — Python
-- Go — Go
-- Rust — Rust
-- Ruby — Ruby
-- PHP — PHP
-- FreeBASIC — BASIC
-- Kotlin Compiler — Kotlin
-- Luau CLI — Luau
-- Arduino CLI — Arduino development
+O projeto inclui um script para gerar uma versão executável utilizando o PyInstaller.
 
-SQL uses the SQLite engine provided by the IDE's integration.
+Para isso, é necessário ter o PyInstaller instalado e executar o script de geração disponibilizado no projeto.
 
-🚀 How to Run
+Mesmo na versão empacotada, compiladores e interpretadores externos continuam sendo necessários para executar determinadas linguagens.
 
-1. Download or clone this repository.
-2. Extract the files if you downloaded a ZIP archive.
-3. Install Python 3.
-4. Run "Iniciar_Forja.bat".
-5. Forja IDE should launch.
+## 📚 Filosofia do projeto
 
-✨ Main Features
+A Forja IDE foi criada com três objetivos principais:
 
-- Code editor with syntax highlighting.
-- Integrated terminal.
-- File and folder explorer.
-- Welcome screen.
-- Session memory and restoration.
-- Automatic saving.
-- Mod system.
-- Python debugging.
-- Arduino integration using the F7 key.
-- Support for multiple programming languages.
+- **Leveza:** evitar recursos desnecessários e manter uma interface simples.
+- **Simplicidade:** facilitar o acesso às ferramentas de programação.
+- **Personalização:** permitir que o usuário adapte a IDE às suas necessidades.
 
-📦 Development Status
+A ideia não é substituir todas as grandes IDEs do mercado, mas oferecer uma alternativa mais simples e personalizável.
 
-Forja IDE is an evolving project. New features, improvements, and bug fixes are developed progressively.
+## 🗺️ Desenvolvimento
 
-Contributions, suggestions, and bug reports are welcome.
+A Forja continua em desenvolvimento e novas funcionalidades podem ser adicionadas nas próximas versões.
 
-**Forja C++** is a lightweight, open-source IDE inspired by Visual Studio Code, built with C++ and Qt 6 for Windows 10 and Windows 11. It aims to provide a simple and efficient coding environment with syntax highlighting, file management, a dark theme, and support for running C, Java, Python, and Ruby programs using separately installed compilers and interpreters.
+Sugestões, relatos de bugs e contribuições são bem-vindos!
 
-The project is designed to be modular and extensible, with future plans for intelligent code completion, debugging tools, an integrated terminal, and additional developer features.
+**Forja IDE 7.5 – Mais autonomia para programar.** 🔨
